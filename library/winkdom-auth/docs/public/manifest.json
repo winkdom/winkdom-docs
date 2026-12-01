@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "product": "winkdom-auth",
-  "title": "Winkdom Auth",
+  "title": "Auth",
   "collection": "Winkdom Auth",
   "version": "0.5.7",
   "documents": [
