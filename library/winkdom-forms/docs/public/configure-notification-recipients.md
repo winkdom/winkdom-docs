@@ -15,4 +15,4 @@ status: publish
 2. In the individual form editor, choose **Use global settings** for forms that should follow later changes to the site-wide list. Choose **Custom recipients** for a form that always needs its own recipients, or **Disabled** when it should send no notification. Review the effective recipient source before saving.
 3. Submit the public form once with synthetic data. Look up that submission in the Forms Inbox and confirm its delivery status. Have the intended recipient check that the message arrived.
 
-The Inbox reports whether WordPress's mail transport accepted the notification. Consult [Winkdom Email](/docs/winkdom-email/) or your configured transport when the submission exists but a message is missing. Refresh the Inbox after an uncertain request before submitting a second test.
+The Inbox reports whether WordPress's mail transport accepted the notification. Consult [Email](/docs/winkdom-email/) or your configured transport when the submission exists but a message is missing. Refresh the Inbox after an uncertain request before submitting a second test.

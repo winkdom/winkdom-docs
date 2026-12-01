@@ -1,7 +1,7 @@
 ---
 title: Get started with Winkdom
 slug: start-here
-excerpt: Install Winkdom Builder and set up the add-ons you need for your WordPress site.
+excerpt: Install Builder and set up the add-ons you need for your WordPress site.
 collection: Winkdom
 section: Getting Started
 section_order: 10
@@ -9,11 +9,11 @@ order: 10
 status: publish
 ---
 
-Install Winkdom Builder and set up the add-ons you need for your WordPress site.
+Install Builder and set up the add-ons you need for your WordPress site.
 
 ## Set up your site
 
-1. Install and activate [Winkdom Builder](/docs/winkdom-builder/) in WordPress.
+1. Install and activate [Builder](/docs/winkdom-builder/) in WordPress.
 2. Install the add-on you need. If your installation has **Winkdom → Add-ons**, use its install or activate action. You can also use **Plugins → Add New Plugin** and upload the add-on’s ZIP.
 3. Open the add-on’s settings to finish its setup. Configure any listed provider or companion plugin before testing that feature.
 4. Test the public experience as a signed-out visitor and use a separate member account to check anything that requires sign-in.
@@ -29,22 +29,22 @@ Install Winkdom Builder and set up the add-ons you need for your WordPress site.
 
 If WordPress.org offers an add-on, you can install it from **Winkdom → Add-ons**. To use a ZIP below, open **Plugins → Add New Plugin → Upload Plugin**, choose the ZIP, and install and activate it.
 
-- [Winkdom Ads ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-ads)
-- [Winkdom Affiliate ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-affiliate)
-- [Winkdom Analytics ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-analytics)
-- [Winkdom Auth ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-auth)
-- [Winkdom Chat ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-chat)
-- [Winkdom Community ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-community)
-- [Winkdom Cookies ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-cookies)
-- [Winkdom CRM ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-crm)
-- [Winkdom Docs ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-docs)
-- [Winkdom Domains ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-domains)
-- [Winkdom Email ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-email)
-- [Winkdom FluentCommunity ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-fluentcommunity)
-- [Winkdom Forms ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-forms)
-- [Winkdom MCP ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-mcp)
-- [Winkdom Media ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-media)
-- [Winkdom Roadmap ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-roadmap)
-- [Winkdom SEO ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-seo)
-- [Winkdom Sites ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-sites)
-- [Winkdom Support ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-support)
+- [Ads ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-ads)
+- [Affiliate ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-affiliate)
+- [Analytics ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-analytics)
+- [Auth ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-auth)
+- [Chat ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-chat)
+- [Community ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-community)
+- [Cookies ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-cookies)
+- [CRM ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-crm)
+- [Docs ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-docs)
+- [Domains ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-domains)
+- [Email ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-email)
+- [FluentCommunity ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-fluentcommunity)
+- [Forms ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-forms)
+- [MCP ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-mcp)
+- [Media ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-media)
+- [Roadmap ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-roadmap)
+- [SEO ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-seo)
+- [Sites ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-sites)
+- [Support ZIP](https://winkdom.com/wp-json/winkdom-addons/v1/free/winkdom-support)

@@ -3,7 +3,7 @@
   "product": "winkdom-auth",
   "title": "Auth",
   "collection": "Winkdom Auth",
-  "version": "0.5.7",
+  "version": "0.5.9-rc.2",
   "documents": [
     "getting-started.md",
     "set-up-two-factor-verification.md",

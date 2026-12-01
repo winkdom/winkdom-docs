@@ -13,7 +13,7 @@ Choose where an ad belongs and check how it behaves before using it on a public 
 
 ## Set up a placement
 
-1. Activate Winkdom Ads from **Winkdom → Add-ons** and open its settings.
+1. Activate Ads from **Winkdom → Add-ons** and open its settings.
 2. Choose the ad source available on your installation and configure it with the account or consent requirements shown in settings.
 3. Assign that source to a supported placement. Start with one placement on a page you can preview.
 4. Check the page as a guest on desktop and mobile. Verify layout, loading behavior, and that optional ad scripts respect [consent settings](/docs/winkdom-cookies/).

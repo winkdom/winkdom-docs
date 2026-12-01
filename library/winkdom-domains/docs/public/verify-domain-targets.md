@@ -17,4 +17,4 @@ status: publish
 
 ## Check public behavior
 
-After the intended record appears in the provider zone, check a public DNS lookup and open the domain in a separate browser session. Allow for the previous record's cache lifetime. DNS resolution and HTTPS readiness are separate checks. For a domain attached to hosted content, also verify the destination under [Winkdom Sites](/docs/winkdom-sites/).
+After the intended record appears in the provider zone, check a public DNS lookup and open the domain in a separate browser session. Allow for the previous record's cache lifetime. DNS resolution and HTTPS readiness are separate checks. For a domain attached to hosted content, also verify the destination under [Sites](/docs/winkdom-sites/).
