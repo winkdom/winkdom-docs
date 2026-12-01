@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-fluentcommunity",
+  "title": "Winkdom FluentCommunity",
+  "collection": "Winkdom FluentCommunity",
+  "version": "0.2.3",
+  "documents": [
+    "getting-started.md",
+    "frame-pages-and-application-routes.md",
+    "test-community-sign-in-and-return.md"
+  ]
+}

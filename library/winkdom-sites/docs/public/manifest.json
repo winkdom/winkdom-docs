@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-sites",
+  "title": "Winkdom Sites",
+  "collection": "Winkdom Sites",
+  "version": "0.6.282",
+  "documents": [
+    "getting-started.md",
+    "recover-a-page-publication.md",
+    "edit-a-connected-sites-page-text.md"
+  ]
+}

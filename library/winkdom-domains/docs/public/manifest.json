@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-domains",
+  "title": "Winkdom Domains",
+  "collection": "Winkdom Domains",
+  "version": "0.3.60",
+  "documents": [
+    "getting-started.md",
+    "separate-registrar-and-dns-access.md",
+    "verify-domain-targets.md"
+  ]
+}

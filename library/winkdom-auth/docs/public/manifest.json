@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-auth",
+  "title": "Winkdom Auth",
+  "collection": "Winkdom Auth",
+  "version": "0.5.7",
+  "documents": [
+    "getting-started.md",
+    "set-up-two-factor-verification.md",
+    "troubleshoot-password-recovery.md"
+  ]
+}

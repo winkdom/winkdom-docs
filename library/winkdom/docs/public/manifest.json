@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "product": "winkdom",
+  "title": "Winkdom",
+  "collection": "Winkdom",
+  "version": "1.0",
+  "documents": [
+    "start-here.md"
+  ]
+}

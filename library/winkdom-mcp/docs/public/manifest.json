@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-mcp",
+  "title": "Winkdom MCP",
+  "collection": "Winkdom MCP",
+  "version": "1.2.1",
+  "documents": [
+    "getting-started.md",
+    "manage-client-credentials.md",
+    "review-and-retry-site-changes.md"
+  ]
+}

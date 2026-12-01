@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "product": "winkdom-docs",
+  "title": "Winkdom Docs",
+  "collection": "Winkdom Docs",
+  "version": "0.57.0",
+  "documents": [
+    "getting-started.md",
+    "organize-guides.md",
+    "markdown-and-releases.md",
+    "connect-repository-publishing.md",
+    "review-reader-feedback.md"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-affiliate",
+  "title": "Winkdom Affiliate",
+  "collection": "Winkdom Affiliate",
+  "version": "0.1.16",
+  "documents": [
+    "getting-started.md",
+    "set-program-terms-and-approvals.md",
+    "trace-a-referred-order.md"
+  ]
+}

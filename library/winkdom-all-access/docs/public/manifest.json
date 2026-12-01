@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "product": "winkdom-all-access",
+  "title": "Winkdom All Access",
+  "collection": "Winkdom All Access",
+  "version": "1.0",
+  "documents": [
+    "license-options.md",
+    "connect-or-move-a-license.md"
+  ]
+}

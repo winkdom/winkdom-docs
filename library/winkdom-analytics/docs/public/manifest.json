@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-analytics",
+  "title": "Winkdom Analytics",
+  "collection": "Winkdom Analytics",
+  "version": "0.7.2",
+  "documents": [
+    "getting-started.md",
+    "read-site-and-resource-reports.md",
+    "connect-ga4-with-consent.md"
+  ]
+}

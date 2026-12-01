@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-media",
+  "title": "Winkdom Media",
+  "collection": "Winkdom Media",
+  "version": "0.12.34",
+  "documents": [
+    "getting-started.md",
+    "move-a-storage-target.md",
+    "diagnose-attachment-delivery.md"
+  ]
+}

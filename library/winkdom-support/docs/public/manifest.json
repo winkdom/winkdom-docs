@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-support",
+  "title": "Winkdom Support",
+  "collection": "Winkdom Support",
+  "version": "0.15.3",
+  "documents": [
+    "getting-started.md",
+    "handle-purchase-linked-requests.md",
+    "verify-support-notifications.md"
+  ]
+}

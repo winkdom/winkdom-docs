@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-crm",
+  "title": "Winkdom CRM",
+  "collection": "Winkdom CRM",
+  "version": "0.1.7",
+  "documents": [
+    "getting-started.md",
+    "filter-and-maintain-contacts.md",
+    "check-contact-capture.md"
+  ]
+}

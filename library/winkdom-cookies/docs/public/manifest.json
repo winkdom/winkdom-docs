@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-cookies",
+  "title": "Winkdom Cookies",
+  "collection": "Winkdom Cookies",
+  "version": "0.8.3",
+  "documents": [
+    "getting-started.md",
+    "classify-scripts-and-embeds.md",
+    "manage-consent-receipts.md"
+  ]
+}

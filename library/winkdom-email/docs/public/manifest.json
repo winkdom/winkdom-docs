@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "winkdom-email",
+  "title": "Winkdom Email",
+  "collection": "Winkdom Email",
+  "version": "0.6.1",
+  "documents": [
+    "getting-started.md",
+    "configure-amazon-ses.md",
+    "diagnose-transactional-mail.md"
+  ]
+}

@@ -1,0 +1,47 @@
+name: Documentation
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      event:
+        description: Verify the connection or queue a documentation sync
+        type: choice
+        required: true
+        default: ping
+        options: [ping, push]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the proposed documentation
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Validate the public library
+        run: python3 tools/validate.py
+
+  publish:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    needs: validate
+    runs-on: ubuntu-latest
+    concurrency:
+      group: winkdom-docs-publish-main
+      cancel-in-progress: false
+    steps:
+      - name: Check out the validated revision
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Notify Winkdom Docs
+        env:
+          DOCS_EVENT: ${{ github.event_name == 'workflow_dispatch' && inputs.event || 'push' }}
+          WINKDOM_DOCS_WEBHOOK_URL: ${{ secrets.WINKDOM_DOCS_WEBHOOK_URL }}
+          WINKDOM_DOCS_WEBHOOK_SECRET: ${{ secrets.WINKDOM_DOCS_WEBHOOK_SECRET }}
+        run: python3 tools/notify.py "$DOCS_EVENT"
