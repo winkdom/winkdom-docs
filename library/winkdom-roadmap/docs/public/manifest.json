@@ -3,7 +3,7 @@
   "product": "winkdom-roadmap",
   "title": "Roadmap",
   "collection": "Winkdom Roadmap",
-  "version": "0.12.0",
+  "version": "0.12.1-rc.3",
   "documents": [
     "getting-started.md",
     "choose-roadmap-views.md",

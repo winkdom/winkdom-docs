@@ -11,6 +11,8 @@ status: publish
 
 Give site visitors control over optional services and verify when those services load.
 
+Visitors can open **Privacy choices** in the footer to review or withdraw consent. The Privacy Policy also includes the preference control.
+
 ## Set up consent
 
 1. Activate Cookies and open its settings. Review the services detected or registered by your site.

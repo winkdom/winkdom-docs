@@ -3,7 +3,7 @@
   "product": "winkdom-cookies",
   "title": "Cookies",
   "collection": "Winkdom Cookies",
-  "version": "0.8.3",
+  "version": "0.8.4",
   "documents": [
     "getting-started.md",
     "classify-scripts-and-embeds.md",
