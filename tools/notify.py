@@ -14,6 +14,7 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener
 ENDPOINT = "https://winkdom.com/wp-json/winkdom-docs/v1/github/webhook"
 DEFAULT_REF = "refs/heads/main"
 REPOSITORY_NAME = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
+COMMIT = re.compile(r"[a-f0-9]{40}")
 
 
 class NoRedirect(HTTPRedirectHandler):
@@ -34,7 +35,13 @@ def main(event):
     if not REPOSITORY_NAME.fullmatch(repository) or ref != DEFAULT_REF:
         sys.exit("Publishing requires the validated repository's main branch.")
 
-    payload = {"repository": {"full_name": repository}, "ref": ref} if event == "push" else {"zen": "Winkdom Docs connection check"}
+    payload = {"zen": "Winkdom Docs connection check"}
+    if event == "push":
+        commit = os.environ.get("GITHUB_SHA", "")
+        run = os.environ.get("GITHUB_RUN_NUMBER", "")
+        if not COMMIT.fullmatch(commit) or not re.fullmatch(r"[1-9][0-9]{0,9}", run):
+            sys.exit("Publishing requires the validated commit and workflow run number.")
+        payload = {"repository": {"full_name": repository}, "ref": ref, "after": commit, "run_number": int(run)}
     body = json.dumps(payload, separators=(",", ":")).encode("utf-8")
     signature = hmac.new(secret.encode("utf-8"), body, hashlib.sha256).hexdigest()
     request = Request(

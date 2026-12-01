@@ -11,7 +11,7 @@ This repository contains the public source for [Winkdom's documentation library]
 
 ## Publish to WordPress
 
-The **Documentation** workflow sends a signed push event after validation succeeds on `main`. Winkdom Docs verifies the event and queues the repository sync. The workflow is the publishing trigger for this repository. Leave native GitHub push webhooks disabled so each change queues once.
+The **Documentation** workflow sends the validated commit in a signed push event after validation succeeds on `main`. Winkdom Docs verifies the event and queues the sync. The Winkdom.com publishing adapter reads the Git tree for that specific commit and checks each downloaded file against its blob hash. The workflow is the publishing trigger for this repository. Leave native GitHub push webhooks disabled so each change queues once.
 
 1. In **Winkdom → Docs → Automation**, enter this repository's owner and name, select `main`, and use `library` as the repository scope. Use **Test connection** and **Validate repository** to verify discovery and the proposed changes before enabling automatic publication.
 2. Set `WINKDOM_DOCS_WEBHOOK_URL` to `https://winkdom.com/wp-json/winkdom-docs/v1/github/webhook` in GitHub Actions repository secrets. Set `WINKDOM_DOCS_WEBHOOK_SECRET` to the matching secret from Winkdom Docs.
