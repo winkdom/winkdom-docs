@@ -18,3 +18,7 @@ status: publish
 ## Turn on one publishing trigger
 
 Use the native GitHub push webhook or a GitHub Actions publisher that sends the signed event after validation. Configure the copied webhook URL and matching secret, then verify the signed ping. Confirm that an approved push on the configured branch queues a sync and that the latest synchronization reports success. Open the affected article as a guest to verify its canonical URL and content.
+
+## Recover from a failed sync
+
+In **Winkdom → Docs → Automation**, check the latest synchronization attempt even if the webhook was accepted. If GitHub reports a rate limit, wait for the limit to reset before using **Sync repository**. For a manifest or Markdown error, fix the reported file on the configured branch before retrying.
